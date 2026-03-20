@@ -1,0 +1,12 @@
+# Generated outputs — unique per run, don't commit
+outputs/
+
+# Claude Code local settings (personal, not shared)
+.claude/settings.local.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Node modules (if any tooling is added later)
+node_modules/
